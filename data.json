@@ -1,0 +1,992 @@
+[
+  {
+    "id": "img-001",
+    "title": "Golden Retriever Field Sprint",
+    "category": "Dogs",
+    "author": "David Miller",
+    "likes": 420,
+    "imageUrl": "https://images.unsplash.com/photo-1552053831-71594a27632d?w=600&auto=format&fit=crop",
+    "description": "A happy golden retriever running through a sunny wildflower meadow.",
+    "dateUploaded": "2026-01-05"
+  },
+  {
+    "id": "img-002",
+    "title": "Cozy Calico Sleep",
+    "category": "Cats",
+    "author": "Sarah Jenkins",
+    "likes": 315,
+    "imageUrl": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600&auto=format&fit=crop",
+    "description": "A peaceful calico cat curled up sleeping on a soft knitted blanket.",
+    "dateUploaded": "2026-01-08"
+  },
+  {
+    "id": "img-003",
+    "title": "Teal Barrel Pipeline",
+    "category": "Waves",
+    "author": "Koa Kalani",
+    "likes": 845,
+    "imageUrl": "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=600&auto=format&fit=crop",
+    "description": "An inside look through a crystal-clear heavy ocean breaking barrel.",
+    "dateUploaded": "2026-01-12"
+  },
+  {
+    "id": "img-004",
+    "title": "Misty Mountain Pines",
+    "category": "Nature",
+    "author": "Emma Woods",
+    "likes": 612,
+    "imageUrl": "https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=600&auto=format&fit=crop",
+    "description": "Morning fog blanketing a majestic valley filled with ancient pine trees.",
+    "dateUploaded": "2026-01-15"
+  },
+  {
+    "id": "img-005",
+    "title": "German Shepherd Lookout",
+    "category": "Dogs",
+    "author": "Marcus Vance",
+    "likes": 290,
+    "imageUrl": "https://images.unsplash.com/photo-1589941013453-ec89f33b5e95?w=600&auto=format&fit=crop",
+    "description": "An alert German Shepherd standing proud on top of a rocky hill summit.",
+    "dateUploaded": "2026-01-20"
+  },
+  {
+    "id": "img-006",
+    "title": "Ginger Kitten Curiosity",
+    "category": "Cats",
+    "author": "Sarah Jenkins",
+    "likes": 540,
+    "imageUrl": "https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=600&auto=format&fit=crop",
+    "description": "A bright-eyed ginger tabby kitten staring directly into the camera lens.",
+    "dateUploaded": "2026-01-22"
+  },
+  {
+    "id": "img-007",
+    "title": "Sunset Shore Break",
+    "category": "Waves",
+    "author": "Koa Kalani",
+    "likes": 730,
+    "imageUrl": "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=600&auto=format&fit=crop",
+    "description": "Golden hour sunlight illuminating a wave crashing softly onto a sandy beach.",
+    "dateUploaded": "2026-01-26"
+  },
+  {
+    "id": "img-008",
+    "title": "Autumn Leaf Trail",
+    "category": "Nature",
+    "author": "Emma Woods",
+    "likes": 489,
+    "imageUrl": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&auto=format&fit=crop",
+    "description": "A secluded forest path covered under a golden tunnel of autumn foliage.",
+    "dateUploaded": "2026-01-30"
+  },
+  {
+    "id": "img-009",
+    "title": "Border Collie Agility",
+    "category": "Dogs",
+    "author": "David Miller",
+    "likes": 380,
+    "imageUrl": "https://images.unsplash.com/photo-1503256207526-0d5d80fa2f47?w=600&auto=format&fit=crop",
+    "description": "A focused black and white Border Collie catching a flying disc mid-air.",
+    "dateUploaded": "2026-02-02"
+  },
+  {
+    "id": "img-010",
+    "title": "Majestic Maine Coon Profile",
+    "category": "Cats",
+    "author": "Liam Gallagher",
+    "likes": 670,
+    "imageUrl": "https://images.unsplash.com/photo-1533738363-b7f9aef128ce?w=600&auto=format&fit=crop",
+    "description": "A close-up of a regal Maine Coon cat with large ears and fluffy winter coat.",
+    "dateUploaded": "2026-02-05"
+  },
+  {
+    "id": "img-011",
+    "title": "Deep Ocean Swell",
+    "category": "Waves",
+    "author": "Ray Collins",
+    "likes": 912,
+    "imageUrl": "https://images.unsplash.com/photo-1439405326854-014607f694d7?w=600&auto=format&fit=crop",
+    "description": "An abstract, moody capture of a massive deep mountain-like open ocean swell.",
+    "dateUploaded": "2026-02-09"
+  },
+  {
+    "id": "img-012",
+    "title": "Alps Reflection Lake",
+    "category": "Nature",
+    "author": "Elena Rostova",
+    "likes": 995,
+    "imageUrl": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600&auto=format&fit=crop",
+    "description": "Symmetrical mountain peaks perfectly mirrored on a crystal-clear alpine lake.",
+    "dateUploaded": "2026-02-12"
+  },
+  {
+    "id": "img-013",
+    "title": "Pug Wrinkle CloseUp",
+    "category": "Dogs",
+    "author": "Marcus Vance",
+    "likes": 510,
+    "imageUrl": "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=600&auto=format&fit=crop",
+    "description": "An adorable, highly expressive close-up shot of a fawn pug looking tilted.",
+    "dateUploaded": "2026-02-15"
+  },
+  {
+    "id": "img-014",
+    "title": "British Shorthair Lounge",
+    "category": "Dogs",
+    "author": "Sarah Jenkins",
+    "likes": 433,
+    "imageUrl": "https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=600&auto=format&fit=crop",
+    "description": "A grey classic British Shorthair cat relaxing on a window sill.",
+    "dateUploaded": "2026-02-19"
+  },
+  {
+    "id": "img-015",
+    "title": "Crashing White Foam",
+    "category": "Waves",
+    "author": "Koa Kalani",
+    "likes": 560,
+    "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&auto=format&fit=crop",
+    "description": "A high-shutter speed dynamic capture of sea foam spraying off an asymmetric wave.",
+    "dateUploaded": "2026-02-22"
+  },
+  {
+    "id": "img-016",
+    "title": "Desert Dune Ridges",
+    "category": "Nature",
+    "author": "Amara Diallo",
+    "likes": 680,
+    "imageUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=600&auto=format&fit=crop",
+    "description": "The stark clean lines of windblown sand dunes stretching out to the horizon.",
+    "dateUploaded": "2026-02-25"
+  },
+  {
+    "id": "img-017",
+    "title": "Siberian Husky Blue Eyes",
+    "category": "Dogs",
+    "author": "David Miller",
+    "likes": 889,
+    "imageUrl": "https://images.unsplash.com/photo-1531804055935-76f44d7c3621?w=600&auto=format&fit=crop",
+    "description": "Stunning piercing blue eyes of a grey Siberian Husky standing in winter snow.",
+    "dateUploaded": "2026-02-28"
+  },
+  {
+    "id": "img-018",
+    "title": "Siamese Window Stare",
+    "category": "Cats",
+    "author": "Liam Gallagher",
+    "likes": 395,
+    "imageUrl": "https://images.unsplash.com/photo-1513360309081-36f5e878f210?w=600&auto=format&fit=crop",
+    "description": "An elegant Siamese cat tracking birds attentively from behind a window.",
+    "dateUploaded": "2026-03-02"
+  },
+  {
+    "id": "img-019",
+    "title": "Emerald Green Backwash",
+    "category": "Waves",
+    "author": "Ray Collins",
+    "likes": 640,
+    "imageUrl": "https://images.unsplash.com/photo-1468436138863-dfb5c5f94a45?w=600&auto=format&fit=crop",
+    "description": "Two waves colliding heavily against one another creating an explosion of emerald green fluid.",
+    "dateUploaded": "2026-03-05"
+  },
+  {
+    "id": "img-020",
+    "title": "Bamboo Zen Forest",
+    "category": "Nature",
+    "author": "Elena Rostova",
+    "likes": 755,
+    "imageUrl": "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=600&auto=format&fit=crop",
+    "description": "Looking straight up into a soaring canopy of giant green bamboo stalks.",
+    "dateUploaded": "2026-03-09"
+  },
+  {
+    "id": "img-021",
+    "title": "French Bulldog Smile",
+    "category": "Dogs",
+    "author": "Marcus Vance",
+    "likes": 622,
+    "imageUrl": "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=600&auto=format&fit=crop",
+    "description": "A happy French Bulldog sitting upright on a modern living room rug.",
+    "dateUploaded": "2026-03-12"
+  },
+  {
+    "id": "img-022",
+    "title": "Black Cat Yellow Eyes",
+    "category": "Cats",
+    "author": "Sarah Jenkins",
+    "likes": 490,
+    "imageUrl": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600&auto=format&fit=crop",
+    "description": "A sleek black panther-like domestic cat showing brilliant golden eyes.",
+    "dateUploaded": "2026-03-14"
+  },
+  {
+    "id": "img-023",
+    "title": "Stormy Cresting Peak",
+    "category": "Waves",
+    "author": "Ray Collins",
+    "likes": 712,
+    "imageUrl": "https://images.unsplash.com/photo-1439405326854-014607f694d7?w=600&auto=format&fit=crop",
+    "description": "A jagged cresting wave peak captured underneath a dark moody sky.",
+    "dateUploaded": "2026-03-18"
+  },
+  {
+    "id": "img-024",
+    "title": "Lavender Field Horizon",
+    "category": "Nature",
+    "author": "Amara Diallo",
+    "likes": 830,
+    "imageUrl": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&auto=format&fit=crop",
+    "description": "Endless neat rows of blooming purple lavender tracking towards a lone oak tree.",
+    "dateUploaded": "2026-03-21"
+  },
+  {
+    "id": "img-025",
+    "title": "Labrador Beach Fetch",
+    "category": "Dogs",
+    "author": "David Miller",
+    "likes": 550,
+    "imageUrl": "https://images.unsplash.com/photo-1534361960057-19889db9621e?w=600&auto=format&fit=crop",
+    "description": "A chocolate lab shaking water off its coat while carrying a stick along the shoreline.",
+    "dateUploaded": "2026-03-25"
+  },
+  {
+    "id": "img-026",
+    "title": "Fluffy Persian Nap",
+    "category": "Cats",
+    "author": "Liam Gallagher",
+    "likes": 310,
+    "imageUrl": "https://images.unsplash.com/photo-1618826411640-d6df44dd3f7a?w=600&auto=format&fit=crop",
+    "description": "A white purebred Persian cat resting comfortably on a luxury velvet sofa cushion.",
+    "dateUploaded": "2026-03-28"
+  },
+  {
+    "id": "img-027",
+    "title": "Curly Lip Lipslide",
+    "category": "Waves",
+    "author": "Koa Kalani",
+    "likes": 690,
+    "imageUrl": "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=600&auto=format&fit=crop",
+    "description": "A glass-like translucent wave lip breaking down softly over a coral reef track.",
+    "dateUploaded": "2026-04-01"
+  },
+  {
+    "id": "img-028",
+    "title": "Yosemite Granite Walls",
+    "category": "Nature",
+    "author": "Emma Woods",
+    "likes": 912,
+    "imageUrl": "https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=600&auto=format&fit=crop",
+    "description": "The monumental sheer cliffs of El Capitan rising dramatically out of Yosemite Valley.",
+    "dateUploaded": "2026-04-04"
+  },
+  {
+    "id": "img-029",
+    "title": "Shiba Inu Autumn Leaves",
+    "category": "Dogs",
+    "author": "Marcus Vance",
+    "likes": 774,
+    "imageUrl": "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=600&auto=format&fit=crop",
+    "description": "A photogenic Shiba Inu sitting perfectly still wrapped in an orange fall scarf.",
+    "dateUploaded": "2026-04-07"
+  },
+  {
+    "id": "img-030",
+    "title": "Tuxedo Cat In The Yard",
+    "category": "Cats",
+    "author": "Sarah Jenkins",
+    "likes": 415,
+    "imageUrl": "https://images.unsplash.com/photo-1533738363-b7f9aef128ce?w=600&auto=format&fit=crop",
+    "description": "A sharp-looking black and white tuxedo cat prowling carefully through lawn grass.",
+    "dateUploaded": "2026-04-10"
+  },
+  {
+    "id": "img-031",
+    "title": "Aqua Marine Tube",
+    "category": "Waves",
+    "author": "Koa Kalani",
+    "likes": 880,
+    "imageUrl": "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=600&auto=format&fit=crop",
+    "description": "Symmetrical circular framing from right inside an empty heavy tropical hollow wave.",
+    "dateUploaded": "2026-04-14"
+  },
+  {
+    "id": "img-032",
+    "title": "Tropical Jungle Waterfall",
+    "category": "Nature",
+    "author": "Elena Rostova",
+    "likes": 845,
+    "imageUrl": "https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?w=600&auto=format&fit=crop",
+    "description": "A powerful hidden waterfall cascading into a pristine pool surrounded by ferns.",
+    "dateUploaded": "2026-04-18"
+  },
+  {
+    "id": "img-033",
+    "title": "Corgi Beach Running",
+    "category": "Dogs",
+    "author": "David Miller",
+    "likes": 655,
+    "imageUrl": "https://images.unsplash.com/photo-1612536057832-2ff7eed58194?w=600&auto=format&fit=crop",
+    "description": "A low-angle dynamic tracking shot of a Welsh Corgi sprinting down a beach line.",
+    "dateUploaded": "2026-04-22"
+  },
+  {
+    "id": "img-034",
+    "title": "Sleeping Bengal Tabby",
+    "category": "Cats",
+    "author": "Liam Gallagher",
+    "likes": 520,
+    "imageUrl": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600&auto=format&fit=crop",
+    "description": "Exquisite leopard-like spots visible on a domestic Bengal cat stretched out asleep.",
+    "dateUploaded": "2026-04-25"
+  },
+  {
+    "id": "img-035",
+    "title": "Exploding Spray Whiteout",
+    "category": "Waves",
+    "author": "Ray Collins",
+    "likes": 610,
+    "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&auto=format&fit=crop",
+    "description": "Strong offshore winds blowing water mist off the back of a large dark ocean wave.",
+    "dateUploaded": "2026-04-29"
+  },
+  {
+    "id": "img-036",
+    "title": "Antelope Canyon Curves",
+    "category": "Nature",
+    "author": "Amara Diallo",
+    "likes": 935,
+    "imageUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=600&auto=format&fit=crop",
+    "description": "Sunbeams cutting through swirling sandstone walls inside a deep slot canyon layout.",
+    "dateUploaded": "2026-05-02"
+  },
+  {
+    "id": "img-037",
+    "title": "Australian Shepherd Attentive",
+    "category": "Dogs",
+    "author": "Marcus Vance",
+    "likes": 589,
+    "imageUrl": "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=600&auto=format&fit=crop",
+    "description": "A beautiful merle-coated Australian Shepherd tracking movements carefully.",
+    "dateUploaded": "2026-05-05"
+  },
+  {
+    "id": "img-038",
+    "title": "Stretching Tabby Cat",
+    "category": "Cats",
+    "author": "Sarah Jenkins",
+    "likes": 340,
+    "imageUrl": "https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=600&auto=format&fit=crop",
+    "description": "A domestic striped tabby cat extending its front paws outwards on a yoga mat.",
+    "dateUploaded": "2026-05-09"
+  },
+  {
+    "id": "img-039",
+    "title": "Heavy Shorebreak Slab",
+    "category": "Waves",
+    "author": "Koa Kalani",
+    "likes": 750,
+    "imageUrl": "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=600&auto=format&fit=crop",
+    "description": "A thick square-shaped wave breaking directly onto shallow damp sand banks.",
+    "dateUploaded": "2026-05-12"
+  },
+  {
+    "id": "img-040",
+    "title": "Snowy Winter Pine Canopy",
+    "category": "Nature",
+    "author": "Emma Woods",
+    "likes": 870,
+    "imageUrl": "https://images.unsplash.com/photo-1486915309851-b0cc1f8a0084?w=600&auto=format&fit=crop",
+    "description": "Crisp heavy snowfall resting neatly on thick high evergreen alpine branches.",
+    "dateUploaded": "2026-05-15"
+  },
+  {
+    "id": "img-041",
+    "title": "Beagle Puppy Grass Sniff",
+    "category": "Dogs",
+    "author": "David Miller",
+    "likes": 812,
+    "imageUrl": "https://images.unsplash.com/photo-1507146426996-ef05306b995a?w=600&auto=format&fit=crop",
+    "description": "A young tri-color Beagle puppy tracking a scent trail closely across green lawn turf.",
+    "dateUploaded": "2026-05-19"
+  },
+  {
+    "id": "img-042",
+    "title": "Sphynx Cat Portrait",
+    "category": "Cats",
+    "author": "Liam Gallagher",
+    "likes": 295,
+    "imageUrl": "https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13?w=600&auto=format&fit=crop",
+    "description": "A striking close-up emphasizing the unique wrinkles and large ears of a hairless Sphynx cat.",
+    "dateUploaded": "2026-05-22"
+  },
+  {
+    "id": "img-043",
+    "title": "Golden Ocean Ripple",
+    "category": "Waves",
+    "author": "Ray Collins",
+    "likes": 640,
+    "imageUrl": "https://images.unsplash.com/photo-1439405326854-014607f694d7?w=600&auto=format&fit=crop",
+    "description": "Fine, wind-blown textures on the surface of water catching sunset glints.",
+    "dateUploaded": "2026-05-26"
+  },
+  {
+    "id": "img-044",
+    "title": "Volcanic Field Moss",
+    "category": "Nature",
+    "author": "Elena Rostova",
+    "likes": 780,
+    "imageUrl": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600&auto=format&fit=crop",
+    "description": "Vibrant lime-green moss carpets covering rolling expanses of old Icelandic lava fields.",
+    "dateUploaded": "2026-05-30"
+  },
+  {
+    "id": "img-045",
+    "title": "Rottweiler Guard Stance",
+    "category": "Dogs",
+    "author": "Marcus Vance",
+    "likes": 435,
+    "imageUrl": "https://images.unsplash.com/photo-1561037404-61cd46aa615b?w=600&auto=format&fit=crop",
+    "description": "A powerful black and tan Rottweiler sitting at attention on a cobblestone courtyard floor.",
+    "dateUploaded": "2026-06-02"
+  },
+  {
+    "id": "img-046",
+    "title": "Playful Scottish Fold",
+    "category": "Cats",
+    "author": "Sarah Jenkins",
+    "likes": 612,
+    "imageUrl": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600&auto=format&fit=crop",
+    "description": "An adorable grey Scottish fold cat flat on its back batting at an imaginary string.",
+    "dateUploaded": "2026-06-05"
+  },
+  {
+    "id": "img-047",
+    "title": "Deep Purple Dawn Horizon",
+    "category": "Waves",
+    "author": "Koa Kalani",
+    "likes": 810,
+    "imageUrl": "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=600&auto=format&fit=crop",
+    "description": "Pre-dawn light casting dark violet tones across glassy perfectly rolling ocean lines.",
+    "dateUploaded": "2026-06-09"
+  },
+  {
+    "id": "img-048",
+    "title": "Redwood Canopy Perspective",
+    "category": "Nature",
+    "author": "Emma Woods",
+    "likes": 940,
+    "imageUrl": "https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=600&auto=format&fit=crop",
+    "description": "Looking straight upward into the towering majestic trunks of giant redwoods.",
+    "dateUploaded": "2026-06-12"
+  },
+  {
+    "id": "img-049",
+    "title": "Cavalier King Charles Portrait",
+    "category": "Dogs",
+    "author": "David Miller",
+    "likes": 670,
+    "imageUrl": "https://images.unsplash.com/photo-1518717758536-85ae29035b6d?w=600&auto=format&fit=crop",
+    "description": "Warm soulful brown eyes of a chestnut and white King Charles spaniel dog.",
+    "dateUploaded": "2026-06-15"
+  },
+  {
+    "id": "img-050",
+    "title": "Cat Eye Macro Detail",
+    "category": "Cats",
+    "author": "Liam Gallagher",
+    "likes": 730,
+    "imageUrl": "https://images.unsplash.com/photo-1533738363-b7f9aef128ce?w=600&auto=format&fit=crop",
+    "description": "A stunning macro photograph capturing the complex iris structures of a bright green cat eye.",
+    "dateUploaded": "2026-06-18"
+  },
+  {
+    "id": "img-051",
+    "title": "Glassy Wave Wall",
+    "category": "Waves",
+    "author": "Ray Collins",
+    "likes": 695,
+    "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&auto=format&fit=crop",
+    "description": "Perfect smooth surface textures on an unridden translucent tracking wave face.",
+    "dateUploaded": "2026-06-21"
+  },
+  {
+    "id": "img-052",
+    "title": "Patagonian Glacial Peaks",
+    "category": "Nature",
+    "author": "Amara Diallo",
+    "likes": 985,
+    "imageUrl": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600&auto=format&fit=crop",
+    "description": "Jagged freezing spires rising high above blue turquoise glacial lakes.",
+    "dateUploaded": "2026-06-25"
+  },
+  {
+    "id": "img-053",
+    "title": "Boxer Dog Mid Sprint",
+    "category": "Dogs",
+    "author": "Marcus Vance",
+    "likes": 512,
+    "imageUrl": "https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=600&auto=format&fit=crop",
+    "description": "A fawn Boxer dog running with full muscular extension across park grass.",
+    "dateUploaded": "2026-06-28"
+  },
+  {
+    "id": "img-054",
+    "title": "White Cat Greenhouse Guard",
+    "category": "Cats",
+    "author": "Sarah Jenkins",
+    "likes": 460,
+    "imageUrl": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600&auto=format&fit=crop",
+    "description": "A pure white cat sitting alertly amidst potted greenhouse plants and ferns.",
+    "dateUploaded": "2026-07-02"
+  },
+  {
+    "id": "img-055",
+    "title": "Frothy Whitewater Vortex",
+    "category": "Waves",
+    "author": "Koa Kalani",
+    "likes": 580,
+    "imageUrl": "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=600&auto=format&fit=crop",
+    "description": "Swirling paths of bubbles and water currents left behind after a heavy wave impacts.",
+    "dateUploaded": "2026-07-05"
+  },
+  {
+    "id": "img-056",
+    "title": "Sunlit Forest Clearing",
+    "category": "Nature",
+    "author": "Emma Woods",
+    "likes": 820,
+    "imageUrl": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&auto=format&fit=crop",
+    "description": "Beams of afternoon sun piercing cleanly through oak trees onto mossy soil rows.",
+    "dateUploaded": "2026-07-09"
+  },
+  {
+    "id": "img-057",
+    "title": "Great Dane Giant Pose",
+    "category": "Dogs",
+    "author": "David Miller",
+    "likes": 640,
+    "imageUrl": "https://images.unsplash.com/photo-1534361960057-19889db9621e?w=600&auto=format&fit=crop",
+    "description": "A massive slate-grey Great Dane resting gracefully outside a suburban home entry.",
+    "dateUploaded": "2026-07-12"
+  },
+  {
+    "id": "img-058",
+    "title": "Calm Gray Tabby Dreamer",
+    "category": "Cats",
+    "author": "Liam Gallagher",
+    "likes": 390,
+    "imageUrl": "https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=600&auto=format&fit=crop",
+    "description": "A serene gray tabby cat sleeping peacefully underneath a warm floor sunbeam.",
+    "dateUploaded": "2026-07-15"
+  },
+  {
+    "id": "img-059",
+    "title": "Heavy Turquoise Crest",
+    "category": "Waves",
+    "author": "Ray Collins",
+    "likes": 890,
+    "imageUrl": "https://images.unsplash.com/photo-1439405326854-014607f694d7?w=600&auto=format&fit=crop",
+    "description": "A massive charging open ocean lip turning a beautiful clear cyan blue color.",
+    "dateUploaded": "2026-07-19"
+  },
+  {
+    "id": "img-060",
+    "title": "Milky Way Desert Night",
+    "category": "Nature",
+    "author": "Amara Diallo",
+    "likes": 999,
+    "imageUrl": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&auto=format&fit=crop",
+    "description": "The dense star cluster of the Milky Way galaxy stretching over desert cactus shapes.",
+    "dateUploaded": "2026-07-22"
+  },
+  {
+    "id": "img-061",
+    "title": "Dachshund Blanket Burrito",
+    "category": "Dogs",
+    "author": "Marcus Vance",
+    "likes": 750,
+    "imageUrl": "https://images.unsplash.com/photo-1514984879728-be0aff75a6e8?w=600&auto=format&fit=crop",
+    "description": "A miniature smooth-haired Dachshund peeking out curiously from inside a fleece blanket.",
+    "dateUploaded": "2026-07-26"
+  },
+  {
+    "id": "img-062",
+    "title": "Fluffy Kitten Paw Stretch",
+    "category": "Cats",
+    "author": "Sarah Jenkins",
+    "likes": 580,
+    "imageUrl": "https://images.unsplash.com/photo-1533738363-b7f9aef128ce?w=600&auto=format&fit=crop",
+    "description": "A tiny kitten resting on its back showing pink paw pads towards the camera.",
+    "dateUploaded": "2026-07-29"
+  },
+  {
+    "id": "img-063",
+    "title": "Wind whipped Ocean Wave",
+    "category": "Waves",
+    "author": "Koa Kalani",
+    "likes": 640,
+    "imageUrl": "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=600&auto=format&fit=crop",
+    "description": "High wind blowing sheets of sea spray backward off an advancing wave crest.",
+    "dateUploaded": "2026-08-02"
+  },
+  {
+    "id": "img-064",
+    "title": "Tulip Field Rows",
+    "category": "Nature",
+    "author": "Elena Rostova",
+    "likes": 815,
+    "imageUrl": "https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?w=600&auto=format&fit=crop",
+    "description": "A vibrant spectrum layout of red, yellow, and pink Dutch tulips stretching out into the distance.",
+    "dateUploaded": "2026-08-05"
+  },
+  {
+    "id": "img-065",
+    "title": "Golden Retriever Lake Jump",
+    "category": "Dogs",
+    "author": "David Miller",
+    "likes": 830,
+    "imageUrl": "https://images.unsplash.com/photo-1552053831-71594a27632d?w=600&auto=format&fit=crop",
+    "description": "Action freezing snapshot of a retriever diving cleanly off a wooden dock into a blue lake.",
+    "dateUploaded": "2026-08-09"
+  },
+  {
+    "id": "img-066",
+    "title": "Calico Shadow Play",
+    "category": "Cats",
+    "author": "Liam Gallagher",
+    "likes": 420,
+    "imageUrl": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600&auto=format&fit=crop",
+    "description": "Interesting shadows from window blinds casting stripes over a sitting calico cat.",
+    "dateUploaded": "2026-08-12"
+  },
+  {
+    "id": "img-067",
+    "title": "Dark Majestic Ocean Lip",
+    "category": "Waves",
+    "author": "Ray Collins",
+    "likes": 760,
+    "imageUrl": "https://images.unsplash.com/photo-1439405326854-014607f694d7?w=600&auto=format&fit=crop",
+    "description": "A heavy deep ocean wave contorting underneath heavy storm rain tracking clouds.",
+    "dateUploaded": "2026-08-16"
+  },
+  {
+    "id": "img-068",
+    "title": "Grand Canyon Layers",
+    "category": "Nature",
+    "author": "Emma Woods",
+    "likes": 930,
+    "imageUrl": "https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=600&auto=format&fit=crop",
+    "description": "Eroded crimson and orange stone layers of the Grand Canyon catching afternoon light.",
+    "dateUploaded": "2026-08-19"
+  },
+  {
+    "id": "img-069",
+    "title": "Border Collie Focused Eye",
+    "category": "Dogs",
+    "author": "Marcus Vance",
+    "likes": 612,
+    "imageUrl": "https://images.unsplash.com/photo-1503256207526-0d5d80fa2f47?w=600&auto=format&fit=crop",
+    "description": "An intense close-up of a herding border collie's intense tracking gaze.",
+    "dateUploaded": "2026-08-22"
+  },
+  {
+    "id": "img-070",
+    "title": "Ginger Cat High Jump",
+    "category": "Cats",
+    "author": "Sarah Jenkins",
+    "likes": 675,
+    "imageUrl": "https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=600&auto=format&fit=crop",
+    "description": "Action stopping freeze frame of a ginger cat leaping up to grab a toy.",
+    "dateUploaded": "2026-08-25"
+  },
+  {
+    "id": "img-071",
+    "title": "Shallow Reef Barrel",
+    "category": "Waves",
+    "author": "Koa Kalani",
+    "likes": 840,
+    "imageUrl": "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=600&auto=format&fit=crop",
+    "description": "A fast spinning translucent cyan wave traveling over shallow tropical coral heads.",
+    "dateUploaded": "2026-08-29"
+  },
+  {
+    "id": "img-072",
+    "title": "Misty Fern Forest Trail",
+    "category": "Nature",
+    "author": "Elena Rostova",
+    "likes": 795,
+    "imageUrl": "https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=600&auto=format&fit=crop",
+    "description": "Dew drops glistening across hundreds of wild ferns lining a humid volcanic forest trail.",
+    "dateUploaded": "2026-09-02"
+  },
+  {
+    "id": "img-073",
+    "title": "Husky Snow Play",
+    "category": "Dogs",
+    "author": "David Miller",
+    "likes": 810,
+    "imageUrl": "https://images.unsplash.com/photo-1531804055935-76f44d7c3621?w=600&auto=format&fit=crop",
+    "description": "A joyful gray Siberian Husky tossing fresh powdery snow into the air.",
+    "dateUploaded": "2026-09-05"
+  },
+  {
+    "id": "img-074",
+    "title": "Siamese Blue Eye Macro",
+    "category": "Cats",
+    "author": "Liam Gallagher",
+    "likes": 530,
+    "imageUrl": "https://images.unsplash.com/photo-1513360309081-36f5e878f210?w=600&auto=format&fit=crop",
+    "description": "A close up macro shot displaying the clear ice-blue eyes of a cross-eyed Siamese cat.",
+    "dateUploaded": "2026-09-09"
+  },
+  {
+    "id": "img-075",
+    "title": "Crashing Coastal Surge",
+    "category": "Waves",
+    "author": "Ray Collins",
+    "likes": 625,
+    "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&auto=format&fit=crop",
+    "description": "Ocean waves striking ocean cliffs creating huge white plumes of ocean spray.",
+    "dateUploaded": "2026-09-12"
+  },
+  {
+    "id": "img-076",
+    "title": "Fuji Cherry Blossoms",
+    "category": "Nature",
+    "author": "Amara Diallo",
+    "likes": 965,
+    "imageUrl": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600&auto=format&fit=crop",
+    "description": "Pink sakura blossoms framing Mount Fuji's snowy cone during a clear spring morning.",
+    "dateUploaded": "2026-09-15"
+  },
+  {
+    "id": "img-077",
+    "title": "Samoyed Smiling Fluff",
+    "category": "Dogs",
+    "author": "Marcus Vance",
+    "likes": 895,
+    "imageUrl": "https://images.unsplash.com/photo-1529429617329-8468abfe2e5b?w=600&auto=format&fit=crop",
+    "description": "An incredibly fluffy white Samoyed dog displaying its signature happy smile.",
+    "dateUploaded": "2026-09-19"
+  },
+  {
+    "id": "img-078",
+    "title": "Black Cat Velvet Hide",
+    "category": "Cats",
+    "author": "Sarah Jenkins",
+    "likes": 390,
+    "imageUrl": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600&auto=format&fit=crop",
+    "description": "A dark black cat peering out carefully from behind heavy emerald drapes.",
+    "dateUploaded": "2026-09-22"
+  },
+  {
+    "id": "img-079",
+    "title": "Backlit Emerald Wave",
+    "category": "Waves",
+    "author": "Koa Kalani",
+    "likes": 735,
+    "imageUrl": "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=600&auto=format&fit=crop",
+    "description": "Late evening sun tracking right through the clean face of a curling wave wall.",
+    "dateUploaded": "2026-09-26"
+  },
+  {
+    "id": "img-080",
+    "title": "Norwegian Fjord Cliffside",
+    "category": "Nature",
+    "author": "Emma Woods",
+    "likes": 912,
+    "imageUrl": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600&auto=format&fit=crop",
+    "description": "Looking down a steep cliffside wall into a massive deep blue saltwater fjord inlet.",
+    "dateUploaded": "2026-09-30"
+  },
+  {
+    "id": "img-081",
+    "title": "Chihuahua Tiny Stand",
+    "category": "Dogs",
+    "author": "David Miller",
+    "likes": 412,
+    "imageUrl": "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=600&auto=format&fit=crop",
+    "description": "A tiny short-haired Chihuahua standing bravely on top of a large leather armchair.",
+    "dateUploaded": "2026-10-02"
+  },
+  {
+    "id": "img-083",
+    "title": "Symmetrical Ocean Fold",
+    "category": "Waves",
+    "author": "Ray Collins",
+    "likes": 680,
+    "imageUrl": "https://images.unsplash.com/photo-1439405326854-014607f694d7?w=600&auto=format&fit=crop",
+    "description": "A rare tracking capture of an oceanic crest folding inward with perfect mathematical balance.",
+    "dateUploaded": "2026-10-09"
+  },
+  {
+    "id": "img-084",
+    "title": "Icelandic Black Sand Stream",
+    "category": "Nature",
+    "author": "Elena Rostova",
+    "likes": 880,
+    "imageUrl": "https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?w=600&auto=format&fit=crop",
+    "description": "Glacial meltwater braiding out into branching pathways over dark volcanic black sand plains.",
+    "dateUploaded": "2026-10-12"
+  },
+  {
+    "id": "img-085",
+    "title": "Corgi Head Tilt",
+    "category": "Dogs",
+    "author": "Marcus Vance",
+    "likes": 790,
+    "imageUrl": "https://images.unsplash.com/photo-1612536057832-2ff7eed58194?w=600&auto=format&fit=crop",
+    "description": "An incredibly expressive Pembroke Welsh Corgi tilting its head at an interesting sound.",
+    "dateUploaded": "2026-10-15"
+  },
+  {
+    "id": "img-086",
+    "title": "Persian Cat Mirror Check",
+    "category": "Cats",
+    "author": "Sarah Jenkins",
+    "likes": 475,
+    "imageUrl": "https://images.unsplash.com/photo-1618826411640-d6df44dd3f7a?w=600&auto=format&fit=crop",
+    "description": "A long-haired white Persian cat inspecting its own reflection in a vintage wardrobe glass pane.",
+    "dateUploaded": "2026-10-19"
+  },
+  {
+    "id": "img-087",
+    "title": "Heavy Sea Foam Patterns",
+    "category": "Waves",
+    "author": "Koa Kalani",
+    "likes": 530,
+    "imageUrl": "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=600&auto=format&fit=crop",
+    "description": "Intricate, web-like tracks of white sea foam stretching across a dark blue wave wall surface.",
+    "dateUploaded": "2026-10-22"
+  },
+  {
+    "id": "img-088",
+    "title": "Sequoia Giant Base",
+    "category": "Nature",
+    "author": "Emma Woods",
+    "likes": 890,
+    "imageUrl": "https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=600&auto=format&fit=crop",
+    "description": "A wide angle view emphasizing a human silhouette standing next to a massive redwood baseline trunk.",
+    "dateUploaded": "2026-10-26"
+  },
+  {
+    "id": "img-089",
+    "title": "Cocker Spaniel Field Rest",
+    "category": "Dogs",
+    "author": "David Miller",
+    "likes": 612,
+    "imageUrl": "https://images.unsplash.com/photo-1518717758536-85ae29035b6d?w=600&auto=format&fit=crop",
+    "description": "A golden-furred Cocker Spaniel resting its chin down calmly inside tall golden grasses.",
+    "dateUploaded": "2026-10-29"
+  },
+  {
+    "id": "img-090",
+    "title": "Kitten In A Toy Basket",
+    "category": "Cats",
+    "author": "Liam Gallagher",
+    "likes": 695,
+    "imageUrl": "https://images.unsplash.com/photo-1533738363-b7f9aef128ce?w=600&auto=format&fit=crop",
+    "description": "A tiny tabby kitten sticking just its head and front paws out of a woven yarn basket.",
+    "dateUploaded": "2026-11-02"
+  },
+  {
+    "id": "img-091",
+    "title": "Ominous Storm Surge",
+    "category": "Waves",
+    "author": "Ray Collins",
+    "likes": 780,
+    "imageUrl": "https://images.unsplash.com/photo-1439405326854-014607f694d7?w=600&auto=format&fit=crop",
+    "description": "Deep Navy grey wave forms charging heavily during an advancing ocean hurricane gale.",
+    "dateUploaded": "2026-11-05"
+  },
+  {
+    "id": "img-092",
+    "title": "Sunlit Canyon River Bend",
+    "category": "Nature",
+    "author": "Amara Diallo",
+    "likes": 940,
+    "imageUrl": "https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=600&auto=format&fit=crop",
+    "description": "An emerald green river snaking sharply around a massive sandstone canyon horseshoe peninsula.",
+    "dateUploaded": "2026-11-09"
+  },
+  {
+    "id": "img-093",
+    "title": "French Bulldog Sleepy Face",
+    "category": "Dogs",
+    "author": "Marcus Vance",
+    "likes": 560,
+    "imageUrl": "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=600&auto=format&fit=crop",
+    "description": "A sleepy French bulldog resting its head heavily over the side of a grey pet bed cushion.",
+    "dateUploaded": "2026-11-12"
+  },
+  {
+    "id": "img-094",
+    "title": "Sphynx Silhouette Window",
+    "category": "Cats",
+    "author": "Sarah Jenkins",
+    "likes": 320,
+    "imageUrl": "https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13?w=600&auto=format&fit=crop",
+    "description": "A sharp, graphic outline silhouette of a hairless Sphynx cat looking through glass.",
+    "dateUploaded": "2026-11-15"
+  },
+  {
+    "id": "img-095",
+    "title": "Translucent Lip Curve",
+    "category": "Waves",
+    "author": "Koa Kalani",
+    "likes": 812,
+    "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&auto=format&fit=crop",
+    "description": "Extreme details visible inside a clear wave sheet right as it throws over into a tube.",
+    "dateUploaded": "2026-11-19"
+  },
+  {
+    "id": "img-096",
+    "title": "Mist Covered Pine Canopy",
+    "category": "Nature",
+    "author": "Emma Woods",
+    "likes": 865,
+    "imageUrl": "https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=600&auto=format&fit=crop",
+    "description": "Heavy gray low fog tracking directly over the sharp tips of dense spruce trees.",
+    "dateUploaded": "2026-11-22"
+  },
+  {
+    "id": "img-097",
+    "title": "Saint Bernard Mountain Sit",
+    "category": "Dogs",
+    "author": "David Miller",
+    "likes": 740,
+    "imageUrl": "https://images.unsplash.com/photo-1561037404-61cd46aa615b?w=600&auto=format&fit=crop",
+    "description": "A massive fluffy Saint Bernard dog resting peacefully against alpine ski resort fences.",
+    "dateUploaded": "2026-11-26"
+  },
+  {
+    "id": "img-098",
+    "title": "Tuxedo Kitten Yawn",
+    "category": "Cats",
+    "author": "Liam Gallagher",
+    "likes": 590,
+    "imageUrl": "https://images.unsplash.com/photo-1533738363-b7f9aef128ce?w=600&auto=format&fit=crop",
+    "description": "A tiny black and white tuxedo kitten opening its mouth wide in a big tired stretch.",
+    "dateUploaded": "2026-11-29"
+  },
+  {
+    "id": "img-099",
+    "title": "Frothy Blue Surf Backwash",
+    "category": "Waves",
+    "author": "Koa Kalani",
+    "likes": 670,
+    "imageUrl": "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=600&auto=format&fit=crop",
+    "description": "A beautiful deep network of aquatic bubbles lit cleanly by late afternoon sunshine rays.",
+    "dateUploaded": "2026-12-02"
+  },
+  {
+    "id": "img-100",
+    "title": "Vibrant Red Maple Sunset",
+    "category": "Nature",
+    "author": "Elena Rostova",
+    "likes": 992,
+    "imageUrl": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600&auto=format&fit=crop",
+    "description": "A deep glowing sunset backlighting a branch of brilliant Japanese red maple leaves.",
+    "dateUploaded": "2026-12-05"
+  }
+]
